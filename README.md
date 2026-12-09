@@ -14,11 +14,11 @@ x install devzat
 
 ## Code insight
 
-Total: **4,739** lines of code across **25** files in the top 5 languages.
+Total: **4,791** lines of code across **25** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 4,656 | 214 | 545 | 18 |
+| Go | 4,708 | 214 | 551 | 18 |
 | Protobuf | 49 | 4 | 15 | 1 |
 | Yaml | 33 | 2 | 1 | 1 |
 | Sh | 1 | 1 | 1 | 1 |
@@ -31,8 +31,8 @@ Total: **4,739** lines of code across **25** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `release-a4a1be9` (2026-07-23)
-- **Last commit**: 2026-07-23
+- **Latest**: `release-1381c1a` (2026-12-08)
+- **Last commit**: 2026-12-08
 - **Assets in release**: 4
 
 ## Popularity
@@ -41,27 +41,27 @@ Total: **4,739** lines of code across **25** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 151 · **Open PRs**: 5 · **Closed issues**: 63 · **Open issues**: 21 · **Commits**: 1026
+- **Releases**: 22 · **Merged PRs**: 152 · **Open PRs**: 4 · **Closed issues**: 63 · **Open issues**: 21 · **Commits**: 1030
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-09 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-09 | 0 | 0 | 1 | 1 | 1 | 0 |
-| last180d | 2026-06-11 | 4 | 4 | 1 | 1 | 1 | 5 |
-| 360d | 2025-12-13 | 16 | 16 | 4 | 2 | 2 | 30 |
-| last720d | 2024-12-18 | 21 | 30 | 4 | 6 | 2 | 91 |
+| 30d | 2026-11-09 | 1 | 1 | 0 | 0 | 0 | 3 |
+| last60d | 2026-10-10 | 1 | 1 | 0 | 0 | 0 | 3 |
+| 90d | 2026-09-10 | 1 | 1 | 0 | 1 | 1 | 3 |
+| last180d | 2026-06-12 | 5 | 5 | 0 | 1 | 1 | 8 |
+| 360d | 2025-12-14 | 17 | 17 | 3 | 2 | 2 | 33 |
+| last720d | 2024-12-19 | 22 | 31 | 3 | 6 | 2 | 95 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [devzat-darwin-arm64](https://github.com/quackduck/devzat/releases/download/release-a4a1be9/devzat-darwin-arm64) | 20.7 MiB | `native/darwin/arm64` |
-| [devzat-linux-amd64](https://github.com/quackduck/devzat/releases/download/release-a4a1be9/devzat-linux-amd64) | 21.5 MiB | `native/linux/x64` |
-| [devzat-linux-arm64](https://github.com/quackduck/devzat/releases/download/release-a4a1be9/devzat-linux-arm64) | 20.2 MiB | `native/linux/arm64` |
-| [devzat-windows-amd64.exe](https://github.com/quackduck/devzat/releases/download/release-a4a1be9/devzat-windows-amd64.exe) | 22.0 MiB | `native/win/x64` |
+| [devzat-darwin-arm64](https://github.com/quackduck/devzat/releases/download/release-1381c1a/devzat-darwin-arm64) | 21.2 MiB | `native/darwin/arm64` |
+| [devzat-linux-amd64](https://github.com/quackduck/devzat/releases/download/release-1381c1a/devzat-linux-amd64) | 22.1 MiB | `native/linux/x64` |
+| [devzat-linux-arm64](https://github.com/quackduck/devzat/releases/download/release-1381c1a/devzat-linux-arm64) | 20.7 MiB | `native/linux/arm64` |
+| [devzat-windows-amd64.exe](https://github.com/quackduck/devzat/releases/download/release-1381c1a/devzat-windows-amd64.exe) | 22.6 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for devzat lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:56:28Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:17:45Z._
