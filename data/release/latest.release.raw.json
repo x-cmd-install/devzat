@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 23167239,
       "digest": "sha256:de295f3ce54ef82889b70dfd1760623bf6efc8058d3001864335eeafd0caf54d",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-08T15:18:37Z",
       "updated_at": "2026-12-08T15:18:39Z",
       "browser_download_url": "https://github.com/quackduck/devzat/releases/download/release-1381c1a/devzat-linux-amd64"
