@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/quackduck/devzat/releases/473925326",
-  "assets_url": "https://api.github.com/repos/quackduck/devzat/releases/473925326/assets",
-  "upload_url": "https://uploads.github.com/repos/quackduck/devzat/releases/473925326/assets{?name,label}",
-  "html_url": "https://github.com/quackduck/devzat/releases/tag/release-1381c1a",
-  "id": 473925326,
+  "url": "https://api.github.com/repos/quackduck/devzat/releases/486421979",
+  "assets_url": "https://api.github.com/repos/quackduck/devzat/releases/486421979/assets",
+  "upload_url": "https://uploads.github.com/repos/quackduck/devzat/releases/486421979/assets{?name,label}",
+  "html_url": "https://github.com/quackduck/devzat/releases/tag/release-f5c7f80",
+  "id": 486421979,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOFSF51M4cP4bO",
-  "tag_name": "release-1381c1a",
+  "node_id": "RE_kwDOFSF51M4c_jXb",
+  "tag_name": "release-f5c7f80",
   "target_commitish": "main",
-  "name": "Build 1381c1a",
+  "name": "Build f5c7f80",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-08T15:17:10Z",
-  "updated_at": "2026-12-08T15:18:40Z",
-  "published_at": "2026-12-08T15:18:40Z",
+  "created_at": "2026-12-17T13:31:03Z",
+  "updated_at": "2026-12-17T13:32:52Z",
+  "published_at": "2026-12-17T13:32:52Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/quackduck/devzat/releases/assets/851009733",
-      "id": 851009733,
-      "node_id": "RA_kwDOFSF51M4yuWDF",
+      "url": "https://api.github.com/repos/quackduck/devzat/releases/assets/895985518",
+      "id": 895985518,
+      "node_id": "RA_kwDOFSF51M41Z6du",
       "name": "devzat-darwin-arm64",
       "label": "",
       "uploader": {
@@ -65,17 +65,17 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 22279250,
-      "digest": "sha256:6ea147d27f934de1fff9ee123d76363ba390365f6b9abda80268e4ab2c42496e",
+      "size": 21771810,
+      "digest": "sha256:bfaa035e05181427ba09937f06945e6bf06a52a7c5cf3160dfb1f025277ae568",
       "download_count": 3,
-      "created_at": "2026-12-08T15:18:37Z",
-      "updated_at": "2026-12-08T15:18:39Z",
-      "browser_download_url": "https://github.com/quackduck/devzat/releases/download/release-1381c1a/devzat-darwin-arm64"
+      "created_at": "2026-12-17T13:32:49Z",
+      "updated_at": "2026-12-17T13:32:51Z",
+      "browser_download_url": "https://github.com/quackduck/devzat/releases/download/release-f5c7f80/devzat-darwin-arm64"
     },
     {
-      "url": "https://api.github.com/repos/quackduck/devzat/releases/assets/851009739",
-      "id": 851009739,
-      "node_id": "RA_kwDOFSF51M4yuWDL",
+      "url": "https://api.github.com/repos/quackduck/devzat/releases/assets/895985513",
+      "id": 895985513,
+      "node_id": "RA_kwDOFSF51M41Z6dp",
       "name": "devzat-linux-amd64",
       "label": "",
       "uploader": {
@@ -101,17 +101,17 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 23167239,
-      "digest": "sha256:de295f3ce54ef82889b70dfd1760623bf6efc8058d3001864335eeafd0caf54d",
-      "download_count": 11,
-      "created_at": "2026-12-08T15:18:37Z",
-      "updated_at": "2026-12-08T15:18:39Z",
-      "browser_download_url": "https://github.com/quackduck/devzat/releases/download/release-1381c1a/devzat-linux-amd64"
+      "size": 22171940,
+      "digest": "sha256:e3212db9ef19052781d076c5d33cdb49824d81e333574435561de9f535ef16b7",
+      "download_count": 3,
+      "created_at": "2026-12-17T13:32:49Z",
+      "updated_at": "2026-12-17T13:32:51Z",
+      "browser_download_url": "https://github.com/quackduck/devzat/releases/download/release-f5c7f80/devzat-linux-amd64"
     },
     {
-      "url": "https://api.github.com/repos/quackduck/devzat/releases/assets/851009735",
-      "id": 851009735,
-      "node_id": "RA_kwDOFSF51M4yuWDH",
+      "url": "https://api.github.com/repos/quackduck/devzat/releases/assets/895985515",
+      "id": 895985515,
+      "node_id": "RA_kwDOFSF51M41Z6dr",
       "name": "devzat-linux-arm64",
       "label": "",
       "uploader": {
@@ -137,17 +137,17 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 21692679,
-      "digest": "sha256:62bc558c99b61071862881e25d3ce7a45dcf843e85fa892d3aa6ef9c826b5656",
-      "download_count": 5,
-      "created_at": "2026-12-08T15:18:37Z",
-      "updated_at": "2026-12-08T15:18:39Z",
-      "browser_download_url": "https://github.com/quackduck/devzat/releases/download/release-1381c1a/devzat-linux-arm64"
+      "size": 21168420,
+      "digest": "sha256:5ae0112430dcdc1f3f18805ea1aa49d8808cf0898f2edd6ea1422fbd7a21bec0",
+      "download_count": 3,
+      "created_at": "2026-12-17T13:32:49Z",
+      "updated_at": "2026-12-17T13:32:50Z",
+      "browser_download_url": "https://github.com/quackduck/devzat/releases/download/release-f5c7f80/devzat-linux-arm64"
     },
     {
-      "url": "https://api.github.com/repos/quackduck/devzat/releases/assets/851009737",
-      "id": 851009737,
-      "node_id": "RA_kwDOFSF51M4yuWDJ",
+      "url": "https://api.github.com/repos/quackduck/devzat/releases/assets/895985516",
+      "id": 895985516,
+      "node_id": "RA_kwDOFSF51M41Z6ds",
       "name": "devzat-windows-amd64.exe",
       "label": "",
       "uploader": {
@@ -173,15 +173,15 @@
       },
       "content_type": "application/x-msdos-program",
       "state": "uploaded",
-      "size": 23670784,
-      "digest": "sha256:b4d2b670401d3abb54afb539b82eb6631de254983b637d3f1f0d4dcde2badafa",
-      "download_count": 6,
-      "created_at": "2026-12-08T15:18:37Z",
-      "updated_at": "2026-12-08T15:18:39Z",
-      "browser_download_url": "https://github.com/quackduck/devzat/releases/download/release-1381c1a/devzat-windows-amd64.exe"
+      "size": 22725120,
+      "digest": "sha256:98b703e6c035c65843c3295cbcc9998ac69ba7faabd0e8ed9e536348e64e93ba",
+      "download_count": 2,
+      "created_at": "2026-12-17T13:32:49Z",
+      "updated_at": "2026-12-17T13:32:51Z",
+      "browser_download_url": "https://github.com/quackduck/devzat/releases/download/release-f5c7f80/devzat-windows-amd64.exe"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/quackduck/devzat/tarball/release-1381c1a",
-  "zipball_url": "https://api.github.com/repos/quackduck/devzat/zipball/release-1381c1a",
-  "body": "From commit: 1381c1a\nGenerated on: 2026-12-08 15:18 UTC\n"
+  "tarball_url": "https://api.github.com/repos/quackduck/devzat/tarball/release-f5c7f80",
+  "zipball_url": "https://api.github.com/repos/quackduck/devzat/zipball/release-f5c7f80",
+  "body": "From commit: f5c7f80\nGenerated on: 2026-12-17 13:32 UTC\n"
 }
