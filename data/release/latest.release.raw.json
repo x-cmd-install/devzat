@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 21771810,
       "digest": "sha256:bfaa035e05181427ba09937f06945e6bf06a52a7c5cf3160dfb1f025277ae568",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-17T13:32:49Z",
       "updated_at": "2026-12-17T13:32:51Z",
       "browser_download_url": "https://github.com/quackduck/devzat/releases/download/release-f5c7f80/devzat-darwin-arm64"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 22171940,
       "digest": "sha256:e3212db9ef19052781d076c5d33cdb49824d81e333574435561de9f535ef16b7",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-12-17T13:32:49Z",
       "updated_at": "2026-12-17T13:32:51Z",
       "browser_download_url": "https://github.com/quackduck/devzat/releases/download/release-f5c7f80/devzat-linux-amd64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 21168420,
       "digest": "sha256:5ae0112430dcdc1f3f18805ea1aa49d8808cf0898f2edd6ea1422fbd7a21bec0",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-17T13:32:49Z",
       "updated_at": "2026-12-17T13:32:50Z",
       "browser_download_url": "https://github.com/quackduck/devzat/releases/download/release-f5c7f80/devzat-linux-arm64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 22725120,
       "digest": "sha256:98b703e6c035c65843c3295cbcc9998ac69ba7faabd0e8ed9e536348e64e93ba",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-17T13:32:49Z",
       "updated_at": "2026-12-17T13:32:51Z",
       "browser_download_url": "https://github.com/quackduck/devzat/releases/download/release-f5c7f80/devzat-windows-amd64.exe"
