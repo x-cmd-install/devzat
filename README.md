@@ -47,12 +47,12 @@ Total: **4,791** lines of code across **25** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 3 | 3 | 0 | 0 | 0 | 5 |
-| last60d | 2026-10-24 | 3 | 3 | 0 | 0 | 0 | 5 |
-| 90d | 2026-09-24 | 3 | 3 | 0 | 0 | 1 | 5 |
-| last180d | 2026-06-26 | 5 | 5 | 0 | 1 | 1 | 7 |
-| 360d | 2025-12-28 | 19 | 19 | 3 | 2 | 2 | 35 |
-| last720d | 2025-01-02 | 24 | 33 | 3 | 6 | 2 | 99 |
+| 30d | 2026-11-24 | 3 | 3 | 0 | 0 | 0 | 5 |
+| last60d | 2026-10-25 | 3 | 3 | 0 | 0 | 0 | 5 |
+| 90d | 2026-09-25 | 3 | 3 | 0 | 0 | 1 | 5 |
+| last180d | 2026-06-27 | 5 | 5 | 0 | 1 | 1 | 7 |
+| 360d | 2025-12-29 | 19 | 19 | 3 | 2 | 2 | 35 |
+| last720d | 2025-01-03 | 24 | 33 | 3 | 6 | 2 | 99 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for devzat lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:12:57Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:59:50Z._
