@@ -37,22 +37,22 @@ Total: **4,782** lines of code across **25** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,078 · **Forks**: 150 · **Open issues**: 84 · **Contributors**: 19
+- **Stars**: 4,078 · **Forks**: 150 · **Open issues**: 85 · **Contributors**: 19
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 155 · **Open PRs**: 4 · **Closed issues**: 63 · **Open issues**: 21 · **Commits**: 1036
+- **Releases**: 25 · **Merged PRs**: 155 · **Open PRs**: 4 · **Closed issues**: 63 · **Open issues**: 22 · **Commits**: 1036
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 4 | 4 | 0 | 0 | 0 | 3 |
-| last60d | 2026-10-29 | 4 | 4 | 0 | 0 | 0 | 6 |
-| 90d | 2026-09-29 | 4 | 4 | 0 | 0 | 0 | 6 |
-| last180d | 2026-07-01 | 6 | 6 | 0 | 1 | 1 | 8 |
-| 360d | 2026-01-02 | 20 | 20 | 3 | 2 | 2 | 36 |
-| last720d | 2025-01-07 | 25 | 34 | 3 | 5 | 2 | 101 |
+| 30d | 2026-11-29 | 4 | 4 | 0 | 0 | 1 | 3 |
+| last60d | 2026-10-30 | 4 | 4 | 0 | 0 | 1 | 6 |
+| 90d | 2026-09-30 | 4 | 4 | 0 | 0 | 1 | 6 |
+| last180d | 2026-07-02 | 6 | 6 | 0 | 1 | 2 | 8 |
+| 360d | 2026-01-03 | 20 | 20 | 3 | 2 | 3 | 36 |
+| last720d | 2025-01-08 | 25 | 34 | 3 | 5 | 3 | 101 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for devzat lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:42:26Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:56:41Z._
